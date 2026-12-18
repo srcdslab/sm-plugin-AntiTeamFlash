@@ -6,7 +6,7 @@
 #include <sdktools>
 #include <cstrike>
 
-#define PLUGIN_VERSION "1.2.5-srcdslab"
+#define PLUGIN_VERSION "1.2.6-srcdslab"
 
 ConVar g_hEnabled;
 ConVar g_hTeam;
